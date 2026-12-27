@@ -1,6 +1,6 @@
 # Mobile Communications — Cellular Uplink Simulation
 
-Monte Carlo simulation of uplink communications in a cellular network, developed as a collaborative final project for the Mobile Communications course (2026–2027) at Universitat Pompeu Fabra.
+Monte Carlo simulation of uplink communications in a cellular network, developed as a collaborative final project for the Mobile Communications course.
 
 The project explores how frequency reuse, fractional power control and propagation conditions affect the signal-to-interference ratio (SIR) and achievable user throughput in an interference-limited wireless network.
 
@@ -85,4 +85,4 @@ Open `notebooks/cellular-uplink-simulation.ipynb` and run the cells in order. Th
 
 ## Academic context
 
-This repository presents original collaborative coursework. The notebook and report are preserved unchanged, including saved plots, outputs and document formatting. The simulation assesses a simplified cellular uplink model rather than a deployed commercial mobile network. Results are reported from the submitted work; the notebook has not been independently rerun for this portfolio.
+This repository presents original collaborative coursework. The simulation assesses a simplified cellular uplink model rather than a deployed commercial mobile network.
